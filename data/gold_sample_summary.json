@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-12-04T17:15:46.467311+00:00",
+  "videos": [
+    {
+      "video_id": "DRVaAbkEIlc",
+      "title": "Aufklärungsauftrag - Komplette Bundespressekonferenz vom 19. September 2016",
+      "date": "2016-09-19",
+      "format": "legacy",
+      "merged_turns": 299,
+      "eligible_turns": 166,
+      "sampled_turns": 50
+    },
+    {
+      "video_id": "3MRO1U7aVEw",
+      "title": "12. Dezember 2025 - Regierungspressekonferenz | BPK",
+      "date": "2025-12-12",
+      "format": "modern",
+      "merged_turns": 526,
+      "eligible_turns": 277,
+      "sampled_turns": 50
+    }
+  ],
+  "total_rows": 100
+}

@@ -80,6 +80,16 @@ python tools/audit_corpus.py
 
 Writes `data/manifest.json` and `data/quality_report.json`.
 
+### Gold sample (works now)
+
+```bash
+python tools/build_gold_sample.py
+```
+
+Writes `data/gold_sample.csv` (100 stratified candidate turns with YouTube
+deep links) and `data/gold_sample_summary.json`. Annotation rules are in
+[`docs/ANNOTATION_GUIDE.md`](docs/ANNOTATION_GUIDE.md).
+
 ### Frontend (not installed yet)
 
 Node 24 is available; `bun` is not installed, although the repo contains

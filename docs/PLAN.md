@@ -85,7 +85,8 @@ from a later stage.
 - [x] Reproducible corpus audit (`tools/audit_corpus.py`)
 - [x] Generated `data/manifest.json` and `data/quality_report.json`
 - [ ] Decide compute target and ASR stack
-- [ ] Select two gold-sample videos (one legacy, one modern)
+- [x] Select two gold-sample videos (one legacy, one modern)
+- [x] Generate stratified candidate turns (`tools/build_gold_sample.py`)
 - [ ] Manually annotate 50 turns per gold video: speaker, name, role, topic
 
 **Acceptance criteria**
