@@ -1,0 +1,592 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2026-12-04T17:14:06.192802+00:00",
+  "source": {
+    "repository": "https://github.com/N7co9/bpk-dashboard",
+    "commit": "1e6176421180fee933c811351116908b6d8d8155",
+    "data_dir": "public/data"
+  },
+  "summary": {
+    "total_videos": 11,
+    "total_words": 76814,
+    "total_duration_seconds": 34066.32,
+    "total_duration_hours": 9.46,
+    "total_segments": 8452,
+    "total_rttm_turns": 6068,
+    "date_range": {
+      "start": "2016-09-19",
+      "end": "2025-12-15"
+    },
+    "speaker_labels": [
+      "SPEAKER_00",
+      "SPEAKER_01",
+      "SPEAKER_02",
+      "SPEAKER_03",
+      "SPEAKER_04",
+      "SPEAKER_05",
+      "SPEAKER_06",
+      "SPEAKER_07",
+      "SPEAKER_08",
+      "SPEAKER_09",
+      "SPEAKER_10",
+      "SPEAKER_11"
+    ]
+  },
+  "videos": [
+    {
+      "video_id": "DRVaAbkEIlc",
+      "title": "Aufklärungsauftrag - Komplette Bundespressekonferenz vom 19. September 2016",
+      "publish_date": "2016-09-19",
+      "date_source": "metadata",
+      "duration_seconds": 2568.0,
+      "duration_source": "metadata",
+      "word_count": 5555,
+      "segment_count": 571,
+      "speaker_count": 12,
+      "speaker_labels": [
+        "SPEAKER_00",
+        "SPEAKER_01",
+        "SPEAKER_02",
+        "SPEAKER_03",
+        "SPEAKER_04",
+        "SPEAKER_05",
+        "SPEAKER_06",
+        "SPEAKER_07",
+        "SPEAKER_08",
+        "SPEAKER_09",
+        "SPEAKER_10",
+        "SPEAKER_11"
+      ],
+      "rttm_turns": 433,
+      "total_speech_seconds": 2200.43,
+      "speech_coverage": 0.857,
+      "top_speaker": "SPEAKER_03",
+      "top_speaker_share_pct": 20.6,
+      "status": "ok",
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "files": {
+        "json": "public/data/json/DRVaAbkEIlc.json",
+        "rttm": "public/data/rttm/DRVaAbkEIlc.rttm",
+        "json_sha256": "418c1842ba8877337f1ee171645366f75fbc88692a50eb8f0fabe78523a43d60",
+        "rttm_sha256": "476a3cfb058dc987197eb8e2fbcd493222d95469dc5692bea9a908d3a15d77d7"
+      },
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        }
+      ]
+    },
+    {
+      "video_id": "DLwyMVRik0s",
+      "title": "20. Dezember 2017 - Komplette Bundespressekonferenz (RegPK)",
+      "publish_date": "2017-12-20",
+      "date_source": "metadata",
+      "duration_seconds": 2922.0,
+      "duration_source": "metadata",
+      "word_count": 6449,
+      "segment_count": 621,
+      "speaker_count": 12,
+      "speaker_labels": [
+        "SPEAKER_00",
+        "SPEAKER_01",
+        "SPEAKER_02",
+        "SPEAKER_03",
+        "SPEAKER_04",
+        "SPEAKER_05",
+        "SPEAKER_06",
+        "SPEAKER_07",
+        "SPEAKER_08",
+        "SPEAKER_09",
+        "SPEAKER_10",
+        "SPEAKER_11"
+      ],
+      "rttm_turns": 467,
+      "total_speech_seconds": 2497.47,
+      "speech_coverage": 0.855,
+      "top_speaker": "SPEAKER_02",
+      "top_speaker_share_pct": 67.7,
+      "status": "ok",
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "files": {
+        "json": "public/data/json/DLwyMVRik0s.json",
+        "rttm": "public/data/rttm/DLwyMVRik0s.rttm",
+        "json_sha256": "0c4168fd44421341e37b9e06bf4b14360180862eea2ef0c5e60da96ab024d5de",
+        "rttm_sha256": "eac7f574868ee09e55eacf9671ace0de17f8d5d7652e666c915a8eded5eb37f9"
+      },
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "hqwr_91kEko",
+      "title": "21. November 2025 - Regierungspressekonferenz | BPK",
+      "publish_date": "2025-11-21",
+      "date_source": "title",
+      "duration_seconds": 2859.0,
+      "duration_source": "metadata",
+      "word_count": 5955,
+      "segment_count": 650,
+      "speaker_count": 12,
+      "speaker_labels": [
+        "SPEAKER_00",
+        "SPEAKER_01",
+        "SPEAKER_02",
+        "SPEAKER_03",
+        "SPEAKER_04",
+        "SPEAKER_05",
+        "SPEAKER_06",
+        "SPEAKER_07",
+        "SPEAKER_08",
+        "SPEAKER_09",
+        "SPEAKER_10",
+        "SPEAKER_11"
+      ],
+      "rttm_turns": 519,
+      "total_speech_seconds": 2430.52,
+      "speech_coverage": 0.85,
+      "top_speaker": "SPEAKER_07",
+      "top_speaker_share_pct": 50.1,
+      "status": "ok",
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "files": {
+        "json": "public/data/json/hqwr_91kEko.json",
+        "rttm": "public/data/rttm/hqwr_91kEko.rttm",
+        "json_sha256": "1989cbe2372b5c11e4e7af0a79dbee5f82fef671fdcc15ce4ea77550d2838f3c",
+        "rttm_sha256": "517e51f5ecc033430265f6e54db898db766213ead72fd481838efd9bc8120fdc"
+      },
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "VLUunsds4mQ",
+      "title": "24. November 2025 - Regierungspressekonferenz | BPK",
+      "publish_date": "2025-11-24",
+      "date_source": "title",
+      "duration_seconds": 3361.0,
+      "duration_source": "metadata",
+      "word_count": 7473,
+      "segment_count": 1398,
+      "speaker_count": 12,
+      "speaker_labels": [
+        "SPEAKER_00",
+        "SPEAKER_01",
+        "SPEAKER_02",
+        "SPEAKER_03",
+        "SPEAKER_04",
+        "SPEAKER_05",
+        "SPEAKER_06",
+        "SPEAKER_07",
+        "SPEAKER_08",
+        "SPEAKER_09",
+        "SPEAKER_10",
+        "SPEAKER_11"
+      ],
+      "rttm_turns": 721,
+      "total_speech_seconds": 2873.81,
+      "speech_coverage": 0.855,
+      "top_speaker": "SPEAKER_02",
+      "top_speaker_share_pct": 66.2,
+      "status": "ok",
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "files": {
+        "json": "public/data/json/VLUunsds4mQ.json",
+        "rttm": "public/data/rttm/VLUunsds4mQ.rttm",
+        "json_sha256": "f8112ebd3fb1bf4bd7f910abaa155b16f1f5107ee4a40d672515e80821dff39a",
+        "rttm_sha256": "cd961d67d362b5b4c858e53d0b9046ee689959836b181fb4ffa99088e82018dd"
+      },
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        }
+      ]
+    },
+    {
+      "video_id": "WPMAXzsSjvI",
+      "title": "26. November 2025 - Regierungspressekonferenz | BPK",
+      "publish_date": "2025-11-26",
+      "date_source": "title",
+      "duration_seconds": 3563.0,
+      "duration_source": "metadata",
+      "word_count": 8410,
+      "segment_count": 908,
+      "speaker_count": 12,
+      "speaker_labels": [
+        "SPEAKER_00",
+        "SPEAKER_01",
+        "SPEAKER_02",
+        "SPEAKER_03",
+        "SPEAKER_04",
+        "SPEAKER_05",
+        "SPEAKER_06",
+        "SPEAKER_07",
+        "SPEAKER_08",
+        "SPEAKER_09",
+        "SPEAKER_10",
+        "SPEAKER_11"
+      ],
+      "rttm_turns": 596,
+      "total_speech_seconds": 3083.27,
+      "speech_coverage": 0.865,
+      "top_speaker": "SPEAKER_10",
+      "top_speaker_share_pct": 68.0,
+      "status": "ok",
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "files": {
+        "json": "public/data/json/WPMAXzsSjvI.json",
+        "rttm": "public/data/rttm/WPMAXzsSjvI.rttm",
+        "json_sha256": "6a289a7f3a20e421b8eed59d2301406535eac3d7a6089c2f57e4167aac137da3",
+        "rttm_sha256": "75b13a834419111685edacd20945f6e4639056b6e10647d5445f174b3bd318e8"
+      },
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "fGf38sN2Q1o",
+      "title": "1. Dezember 2025 - Regierungspressekonferenz | BPK",
+      "publish_date": "2025-12-01",
+      "date_source": "title",
+      "duration_seconds": 3898.0,
+      "duration_source": "metadata",
+      "word_count": 8990,
+      "segment_count": 890,
+      "speaker_count": 12,
+      "speaker_labels": [
+        "SPEAKER_00",
+        "SPEAKER_01",
+        "SPEAKER_02",
+        "SPEAKER_03",
+        "SPEAKER_04",
+        "SPEAKER_05",
+        "SPEAKER_06",
+        "SPEAKER_07",
+        "SPEAKER_08",
+        "SPEAKER_09",
+        "SPEAKER_10",
+        "SPEAKER_11"
+      ],
+      "rttm_turns": 785,
+      "total_speech_seconds": 3393.06,
+      "speech_coverage": 0.87,
+      "top_speaker": "SPEAKER_02",
+      "top_speaker_share_pct": 60.6,
+      "status": "ok",
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "files": {
+        "json": "public/data/json/fGf38sN2Q1o.json",
+        "rttm": "public/data/rttm/fGf38sN2Q1o.rttm",
+        "json_sha256": "9902c40e14eb9f94ddf5501060a75af9e1fce306efb7dc47a6ce8c0ae6ec2cbc",
+        "rttm_sha256": "1136e8fd9b37b1a8f321c003c442687630ce98f3a001b4fa8eaccd0c5d7c4021"
+      },
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "ngwh6xglmfw",
+      "title": "3. Dezember 2025 - Regierungspressekonferenz | BPK",
+      "publish_date": "2025-12-03",
+      "date_source": "title",
+      "duration_seconds": 3184.0,
+      "duration_source": "metadata",
+      "word_count": 7574,
+      "segment_count": 896,
+      "speaker_count": 12,
+      "speaker_labels": [
+        "SPEAKER_00",
+        "SPEAKER_01",
+        "SPEAKER_02",
+        "SPEAKER_03",
+        "SPEAKER_04",
+        "SPEAKER_05",
+        "SPEAKER_06",
+        "SPEAKER_07",
+        "SPEAKER_08",
+        "SPEAKER_09",
+        "SPEAKER_10",
+        "SPEAKER_11"
+      ],
+      "rttm_turns": 497,
+      "total_speech_seconds": 2815.0,
+      "speech_coverage": 0.884,
+      "top_speaker": "SPEAKER_11",
+      "top_speaker_share_pct": 25.6,
+      "status": "ok",
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "files": {
+        "json": "public/data/json/ngwh6xglmfw.json",
+        "rttm": "public/data/rttm/ngwh6xglmfw.rttm",
+        "json_sha256": "4f2696e26177fb241b369671019db3080ef55f3b9c49cc326d715822d22bed0d",
+        "rttm_sha256": "21c8b8b6176d2050ad7dbf8a70167f5dfff42eb58a535cbfc2aabb0b78b7fed8"
+      },
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "NRVsmQ6V_CY",
+      "title": "8. Dezember 2025 - Regierungspressekonferenz | BPK",
+      "publish_date": "2025-12-08",
+      "date_source": "metadata",
+      "duration_seconds": 1655.0,
+      "duration_source": "metadata",
+      "word_count": 3433,
+      "segment_count": 328,
+      "speaker_count": 12,
+      "speaker_labels": [
+        "SPEAKER_00",
+        "SPEAKER_01",
+        "SPEAKER_02",
+        "SPEAKER_03",
+        "SPEAKER_04",
+        "SPEAKER_05",
+        "SPEAKER_06",
+        "SPEAKER_07",
+        "SPEAKER_08",
+        "SPEAKER_09",
+        "SPEAKER_10",
+        "SPEAKER_11"
+      ],
+      "rttm_turns": 297,
+      "total_speech_seconds": 1368.69,
+      "speech_coverage": 0.827,
+      "top_speaker": "SPEAKER_03",
+      "top_speaker_share_pct": 36.3,
+      "status": "ok",
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "files": {
+        "json": "public/data/json/NRVsmQ6V_CY.json",
+        "rttm": "public/data/rttm/NRVsmQ6V_CY.rttm",
+        "json_sha256": "dbc3b2ee760a2f933bc6dc95185d76e4a04650d60df2b6324655992497e307fe",
+        "rttm_sha256": "ddbbd3759392cd2124a68a618ef387623c69fe5511cb246a89846c1aaa22a474"
+      },
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "3MRO1U7aVEw",
+      "title": "12. Dezember 2025 - Regierungspressekonferenz | BPK",
+      "publish_date": "2025-12-12",
+      "date_source": "metadata",
+      "duration_seconds": 4262.0,
+      "duration_source": "metadata",
+      "word_count": 10011,
+      "segment_count": 952,
+      "speaker_count": 12,
+      "speaker_labels": [
+        "SPEAKER_00",
+        "SPEAKER_01",
+        "SPEAKER_02",
+        "SPEAKER_03",
+        "SPEAKER_04",
+        "SPEAKER_05",
+        "SPEAKER_06",
+        "SPEAKER_07",
+        "SPEAKER_08",
+        "SPEAKER_09",
+        "SPEAKER_10",
+        "SPEAKER_11"
+      ],
+      "rttm_turns": 770,
+      "total_speech_seconds": 3764.16,
+      "speech_coverage": 0.883,
+      "top_speaker": "SPEAKER_03",
+      "top_speaker_share_pct": 48.8,
+      "status": "ok",
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "files": {
+        "json": "public/data/json/3MRO1U7aVEw.json",
+        "rttm": "public/data/rttm/3MRO1U7aVEw.rttm",
+        "json_sha256": "7f3965570991b49fb701deb6e31a6e8b64f477c5ba170601e50407e6a5ab24b3",
+        "rttm_sha256": "cfcdda2a57fca6e5d48b6f6ab7e728f01982bcd7f5b884026fab6e6cd40360fb"
+      },
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "rXB-zo5Jb0c",
+      "title": "15. Dezember 2025 - Regierungspressekonferenz | BPK",
+      "publish_date": "2025-12-15",
+      "date_source": "title",
+      "duration_seconds": 2472.0,
+      "duration_source": "metadata",
+      "word_count": 5554,
+      "segment_count": 529,
+      "speaker_count": 12,
+      "speaker_labels": [
+        "SPEAKER_00",
+        "SPEAKER_01",
+        "SPEAKER_02",
+        "SPEAKER_03",
+        "SPEAKER_04",
+        "SPEAKER_05",
+        "SPEAKER_06",
+        "SPEAKER_07",
+        "SPEAKER_08",
+        "SPEAKER_09",
+        "SPEAKER_10",
+        "SPEAKER_11"
+      ],
+      "rttm_turns": 351,
+      "total_speech_seconds": 2166.12,
+      "speech_coverage": 0.876,
+      "top_speaker": "SPEAKER_11",
+      "top_speaker_share_pct": 80.3,
+      "status": "ok",
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "files": {
+        "json": "public/data/json/rXB-zo5Jb0c.json",
+        "rttm": "public/data/rttm/rXB-zo5Jb0c.rttm",
+        "json_sha256": "b5fe0315c0389079c4b224349c24bdffc25a150f557edc9dee20c4eeb3173388",
+        "rttm_sha256": "83d8b1661eee6a73c5d90ed2cb5dab5f54cfe0ff750c01a3fd4e23b10b5da843"
+      },
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "1 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "bgpjF2wwM7M",
+      "title": "",
+      "publish_date": null,
+      "date_source": "unknown",
+      "duration_seconds": 3322.32,
+      "duration_source": "segments",
+      "word_count": 7410,
+      "segment_count": 709,
+      "speaker_count": 12,
+      "speaker_labels": [
+        "SPEAKER_00",
+        "SPEAKER_01",
+        "SPEAKER_02",
+        "SPEAKER_03",
+        "SPEAKER_04",
+        "SPEAKER_05",
+        "SPEAKER_06",
+        "SPEAKER_07",
+        "SPEAKER_08",
+        "SPEAKER_09",
+        "SPEAKER_10",
+        "SPEAKER_11"
+      ],
+      "rttm_turns": 632,
+      "total_speech_seconds": 2851.97,
+      "speech_coverage": 0.858,
+      "top_speaker": "SPEAKER_10",
+      "top_speaker_share_pct": 75.4,
+      "status": "ok",
+      "model": "mlx-community/whisper-large-v3-turbo",
+      "files": {
+        "json": "public/data/json/bgpjF2wwM7M.json",
+        "rttm": "public/data/rttm/bgpjF2wwM7M.rttm",
+        "json_sha256": "b6cb061373b1734c4126967262b62f2cd4406a9eb308e8d0f10f8b2cbfe543d5",
+        "rttm_sha256": "0b57dd516f6e2b01e9702eac4ddf4f3f544f2aa00f04bc75b868f80df7c93e5b"
+      },
+      "issues": [
+        {
+          "code": "missing_title",
+          "severity": "medium",
+          "detail": "original_title is empty"
+        },
+        {
+          "code": "missing_date",
+          "severity": "medium",
+          "detail": "no publish_date in metadata and no parseable date in title"
+        },
+        {
+          "code": "zero_duration_metadata",
+          "severity": "high",
+          "detail": "metadata=0, last segment end=3322.3s"
+        },
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    }
+  ]
+}

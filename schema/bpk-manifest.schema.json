@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/N7co9/bpk-dashboard/schema/bpk-manifest.schema.json",
+  "title": "BPK corpus manifest",
+  "description": "Authoritative inventory of raw BPK artifacts, their checksums and derived quality signals.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "summary", "videos"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "source": {
+      "type": "object",
+      "properties": {
+        "repository": { "type": "string" },
+        "commit": { "type": ["string", "null"] },
+        "data_dir": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "summary": {
+      "type": "object",
+      "required": ["total_videos"],
+      "properties": {
+        "total_videos": { "type": "integer", "minimum": 0 },
+        "total_words": { "type": "integer", "minimum": 0 },
+        "total_duration_seconds": { "type": "number", "minimum": 0 },
+        "total_duration_hours": { "type": "number", "minimum": 0 },
+        "total_segments": { "type": "integer", "minimum": 0 },
+        "total_rttm_turns": { "type": "integer", "minimum": 0 },
+        "date_range": {
+          "type": "object",
+          "properties": {
+            "start": { "type": ["string", "null"] },
+            "end": { "type": ["string", "null"] }
+          },
+          "additionalProperties": false
+        },
+        "speaker_labels": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": true
+    },
+    "videos": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/video" }
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "video": {
+      "type": "object",
+      "required": ["video_id", "files"],
+      "properties": {
+        "video_id": { "type": "string", "minLength": 1 },
+        "title": { "type": "string" },
+        "publish_date": { "type": ["string", "null"] },
+        "date_source": { "enum": ["metadata", "title", "unknown"] },
+        "duration_seconds": { "type": "number", "minimum": 0 },
+        "duration_source": { "enum": ["metadata", "segments", "unknown"] },
+        "word_count": { "type": "integer", "minimum": 0 },
+        "segment_count": { "type": "integer", "minimum": 0 },
+        "speaker_count": { "type": "integer", "minimum": 0 },
+        "speaker_labels": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "rttm_turns": { "type": "integer", "minimum": 0 },
+        "total_speech_seconds": { "type": "number", "minimum": 0 },
+        "speech_coverage": { "type": "number", "minimum": 0 },
+        "top_speaker": { "type": ["string", "null"] },
+        "top_speaker_share_pct": { "type": "number", "minimum": 0 },
+        "status": { "type": "string" },
+        "model": { "type": "string" },
+        "files": {
+          "type": "object",
+          "required": ["json"],
+          "properties": {
+            "json": { "type": "string" },
+            "rttm": { "type": ["string", "null"] },
+            "json_sha256": { "type": "string" },
+            "rttm_sha256": { "type": ["string", "null"] }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

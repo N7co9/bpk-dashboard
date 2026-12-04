@@ -1,0 +1,216 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2026-12-04T17:14:06.192802+00:00",
+  "source": {
+    "repository": "https://github.com/N7co9/bpk-dashboard",
+    "commit": "1e6176421180fee933c811351116908b6d8d8155",
+    "data_dir": "public/data"
+  },
+  "summary": {
+    "videos": 11,
+    "videos_with_issues": 11,
+    "issues_by_code": {
+      "missing_date": 1,
+      "missing_title": 1,
+      "speaker_count_at_cap": 11,
+      "zdf_hallucination": 9,
+      "zero_duration_metadata": 1
+    },
+    "issues_by_severity": {
+      "high": 21,
+      "medium": 2
+    },
+    "speaker_cap": 12,
+    "all_videos_at_speaker_cap": true,
+    "zdf_hallucination_videos": [
+      "DLwyMVRik0s",
+      "hqwr_91kEko",
+      "WPMAXzsSjvI",
+      "fGf38sN2Q1o",
+      "ngwh6xglmfw",
+      "NRVsmQ6V_CY",
+      "3MRO1U7aVEw",
+      "rXB-zo5Jb0c",
+      "bgpjF2wwM7M"
+    ]
+  },
+  "global_findings": [
+    "Speaker labels (SPEAKER_NN) are per-file ordinals, not cross-video identities.",
+    "All videos hit the diarization cap of 12 speakers; over-splitting is likely.",
+    "Global speaker rankings in speaker_analysis.json are invalid until identity resolution exists.",
+    "Whisper name errors and ZDF subtitle hallucinations require a dedicated normalization stage.",
+    "Several metadata dates are missing; title dates are used as a fallback in this manifest."
+  ],
+  "videos": [
+    {
+      "video_id": "DRVaAbkEIlc",
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        }
+      ]
+    },
+    {
+      "video_id": "DLwyMVRik0s",
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "hqwr_91kEko",
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "VLUunsds4mQ",
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        }
+      ]
+    },
+    {
+      "video_id": "WPMAXzsSjvI",
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "fGf38sN2Q1o",
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "ngwh6xglmfw",
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "NRVsmQ6V_CY",
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "3MRO1U7aVEw",
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "rXB-zo5Jb0c",
+      "issues": [
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "1 ZDF subtitle-credit lines"
+        }
+      ]
+    },
+    {
+      "video_id": "bgpjF2wwM7M",
+      "issues": [
+        {
+          "code": "missing_title",
+          "severity": "medium",
+          "detail": "original_title is empty"
+        },
+        {
+          "code": "missing_date",
+          "severity": "medium",
+          "detail": "no publish_date in metadata and no parseable date in title"
+        },
+        {
+          "code": "zero_duration_metadata",
+          "severity": "high",
+          "detail": "metadata=0, last segment end=3322.3s"
+        },
+        {
+          "code": "speaker_count_at_cap",
+          "severity": "high",
+          "detail": "12 labels (cap=12); likely over-split"
+        },
+        {
+          "code": "zdf_hallucination",
+          "severity": "high",
+          "detail": "4 ZDF subtitle-credit lines"
+        }
+      ]
+    }
+  ]
+}
